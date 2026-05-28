@@ -1,0 +1,6 @@
+path	impact_tier	called_by	description
+
+src/main.py	high	__main__	Entry point, parses CLI arguments
+src/db/connect.py	critical	main.py	Database connection factory
+src/utils/helpers.py	low	connect.py, main.py	Shared utility functions
+tests/test_db.py	medium	connect.py	Unit tests for database module
